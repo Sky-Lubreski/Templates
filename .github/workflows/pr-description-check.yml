@@ -23,6 +23,7 @@ jobs:
     needs: detect
     if: needs.detect.outputs.non_template_changed == 'true'
     runs-on: ubuntu-26.04
+    timeout-minutes: 10
     permissions:
       pull-requests: write
       issues: write
@@ -49,6 +50,7 @@ jobs:
   check-description:
     needs: detect
     runs-on: ubuntu-26.04
+    timeout-minutes: 10
     permissions:
       pull-requests: write
       issues: write

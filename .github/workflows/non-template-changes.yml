@@ -19,6 +19,7 @@ jobs:
   check:
     name: Check changed files
     runs-on: ubuntu-26.04
+    timeout-minutes: 10
     permissions:
       contents: read
       pull-requests: write
@@ -120,6 +121,7 @@ jobs:
     needs: check
     if: needs.check.outputs.non_template_changed == 'true'
     runs-on: ubuntu-26.04
+    timeout-minutes: 10
     environment: non-template-changes
     permissions: {}
     steps:
