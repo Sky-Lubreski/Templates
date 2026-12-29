@@ -9,6 +9,7 @@ on:
 jobs:
   label-templates:
     runs-on: ubuntu-26.04
+    timeout-minutes: 10
     permissions:
       pull-requests: write
       issues: write
